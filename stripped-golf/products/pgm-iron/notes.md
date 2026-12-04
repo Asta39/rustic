@@ -26,9 +26,11 @@ Workflow: every take was checked by a reviewer subagent against the owner's phot
 
 Ian flagged that the first full-club shots (XmRLCdFBfo, iGxmYbD3uK) had a shaft too short for the real club. Measured from owner photo 02: total length is about 12.5–13× the head's heel-to-toe width, grip about 30%, bare shaft about 60%. Generated full-club shots always inflate the head (4.6–8.5×), so 02 and 04 are now edits of the owner's own photo (refs/ref-full-club-upright.jpg, refs/ref-full-club-diagonal.jpg), and the reviewer measured each take against those ratios.
 
-## Not done yet
+## Ecommerce exports (2026-12-04)
 
-- `ecommerce/` 2048×2048 JPG (q82) + WebP (q80) exports: still blocked, because the cloud container refuses `pikaso.cdnpk.net` (Magnific downloads), checked 2026-12-04.
+`ecommerce/pgm-iron-NN-<shot>.jpg` and `.webp`, 11 shots (02 and 04 are the true-length redo), 2048×2048, sRGB profile embedded, downscaled from the 4K masters (Lanczos). JPG progressive quality 82, WebP quality 80, all under 600 KB with no quality step-downs.
+
+- Not exported yet: `instagram/`, `tiktok/`, `details/` sizes.
 
 ## Rejects (summary)
 
