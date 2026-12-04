@@ -30,9 +30,13 @@ Backups that also passed: 03 ov2lCGb829, 08 rgtzwQ9xtc, 09 lJf061Sgv9.
 - Back long side: "POWER DISTANCE".
 - Barcode sticker (lid), Chinese info label and holographic seals (base) removed in all shots.
 
-## Not done yet
+## Ecommerce exports (2026-12-04)
 
-- `ecommerce/` 2048×2048 JPG (q82) + WebP (q80) exports: still blocked because the cloud container refuses `pikaso.cdnpk.net` (Magnific downloads), checked 2026-12-04.
+`ecommerce/pgm-power-distance-balls-12-NN-<shot>.jpg` and `.webp`, 10 shots, 2048×2048, sRGB profile embedded, downscaled from the 4K masters (Lanczos).
+
+- JPG progressive quality 82, WebP quality 80, all under 600 KB.
+- Exceptions: `05-detail-power-distance` and `06-detail-logo` (fine card grain) use JPG q80 to stay under 600 KB.
+- Not exported yet: `instagram/`, `tiktok/`, `details/` sizes.
 
 ## Rejects (summary)
 
