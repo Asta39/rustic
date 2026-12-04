@@ -22,11 +22,18 @@ Set: wide matte charcoal round podium, centred, on seamless white (same as the P
 | 12 | On hand, back | https://www.magnific.com/app/creation/ov2lwux829 | Fits like a second skin: the PGM golf glove on the hand. | real photo 16 cut out onto white (real skin pixels), padded square, upscaled 2x |
 | 13 | On hand, three-quarter | https://www.magnific.com/app/creation/MB9kmexDCm | Secure, comfortable grip from first tee to final putt. | edit of photo 11; slightly more frontal than the source |
 
+## Ecommerce exports (2026-12-04)
+
+`ecommerce/pgm-golf-glove-NN-<shot>.jpg` and `.webp`, 13 shots, 2048×2048, sRGB profile embedded, Lanczos resize from the masters. JPG progressive quality 82, WebP quality 80, all under 600 KB with no quality step-downs.
+
+- 03 side was exported from Magnific's untouched 5760px original of the 2x upscale.
+- 05 pack front: the master is only 2004px, so it was scaled up 2% to 2048 with a plain Lanczos resize (no generative upscaler, so the badge text is unchanged).
+- 06 and 12 masters had an alpha channel (fully opaque); flattened onto white.
+
 ## Not done yet
 
-- `ecommerce/` 2048×2048 JPG (q82) + WebP (q80) exports, and `instagram/`, `tiktok/`, `details/` crops: blocked because Magnific downloads (`pikaso.cdnpk.net`) are refused by the network, same as the PGM VS shoot.
+- `instagram/`, `tiktok/`, `details/` crops.
 - No full-body model shots: for a glove the two on-hand shots carry the "on model" requirement.
-- Shot 05 is 2004px, just under the 2048 ecommerce size.
 - Shots 03, 10 and 12 were upscaled from under 4096px masters (the spec says never upscale to fill). Each was the only way to keep real pixels or approved text; flagged in case Ian wants them redone natively.
 
 ## Rejects (summary)
