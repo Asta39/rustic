@@ -34,4 +34,4 @@ Exports: `ecommerce/` 2048×2048 JPG q82 progressive sRGB + WebP q80, all under 
 
 Shaft growing out of the sole (5), wrong sole logo placement / badge rotated against the PGM logo (3), cranked hosel neck (3), head too big in full-putter shots (5), mirrored head (1), bent/recessed alignment line (1), grip shown as a loose part with no shaft (2), shaft text running the wrong way (1), mattress background (1), invented tab on face top (1).
 
-Credits: about 6,700 Magnific credits (42 Nano Banana Pro 4K generations at 150, 2 edits at 270, background removals 3 each).
+Credits: about 7,000 Magnific credits (43 Nano Banana Pro 4K generations at 150, 2 edits at 270, background removals at 3).
