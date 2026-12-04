@@ -4,7 +4,7 @@ Source: 17 owner photos taken 2026-12-04 (`source/01.jpg`–`17.jpg`, see `sourc
 
 Set: wide matte charcoal round podium on seamless white (approved look), square 1:1. Model: Nano Banana Pro (Magnific), 4K masters. Plastic shipping wrap removed in every shot. Reference crops used for generation are in `refs/`.
 
-Workflow: every take went to a reviewer subagent (shape, every printed mark checked at full size, physical orientation, club proportions, studio look) and was redone or retouched until it passed. Three review rounds.
+Workflow: every take went to a reviewer subagent (shape, every printed mark checked at full size, physical orientation, club proportions, studio look) and was redone or retouched until it passed. Four review rounds; all 11 approved.
 
 ## Finals
 
@@ -12,7 +12,7 @@ Workflow: every take went to a reviewer subagent (shape, every printed mark chec
 |---|---|---|---|
 | 01 | Hero: head lying face-down on podium, back printing up | https://www.magnific.com/app/creation/3zju2deREY | generated |
 | 02 | Full club standing on podium, face to camera | https://www.magnific.com/app/creation/8aAOOMHIrU (+ backdrop whitened, `masters/`) | edit of a true-scale composite of the owner's photos (head from 08, shaft and grip from 02), shaft label removed |
-| 03 | Clubface at address on podium | https://www.magnific.com/app/creation/3zjuqMrREY (+ backdrop replaced, `masters/`) | generated, then cut out and placed on seamless white |
+| 03 | Clubface at address on podium | https://www.magnific.com/app/creation/3zjuqMrREY (+ backdrop replaced, `masters/`) | generated, then cut out and placed on seamless white with a contact shadow |
 | 04 | Flat lay, full club, top-down | https://www.magnific.com/app/creation/1lI0HWdr4r (+ backdrop whitened, `masters/`) | edit of the true-scale composite, grip and heel retouched |
 | 05 | Back of head (head up, as the printing reads) | `masters/` (from https://www.magnific.com/app/creation/1lI0TJar4r) | edit of owner photo 14; sole mark healed, medallion replaced with the clean one from 07 |
 | 06 | Detail: PGM logo | `masters/` (crop of https://www.magnific.com/app/creation/XmRwvMKBfo) | 2860px crop so the sole is out of frame, dust healed |
