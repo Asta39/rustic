@@ -9,20 +9,25 @@ Set: wide matte charcoal round podium, centred, on seamless white. Model: Nano B
 | # | Shot | Magnific | Known issue |
 |---|---|---|---|
 | 01 | Hero, front three-quarter | https://www.magnific.com/app/creation/XmRqd3XBfo | none |
-| 02 | Side, from left corner (end panel) | https://www.magnific.com/app/creation/w4QnZND7EI | side label reads "Distance," (comma). Fix by pasting label from 01 |
+| 02 | Side, from left corner (end panel) | https://www.magnific.com/app/creation/w4QnZND7EI | fixed in export: label text pasted from 01 (perspective-warped), now reads "Wicked Distance; Incredible Feel®" |
 | 03 | Top-down lid | https://www.magnific.com/app/creation/CqTgF7FEEy | "Pro Golf Master" font slightly plainer than print |
 | 04 | Detail: PGM logo | https://www.magnific.com/app/creation/nVwmfRyYQD | none |
 | 05 | Detail: VS / FAMOUS BRAND | https://www.magnific.com/app/creation/ov2KsFr829 | none |
 | 06 | Detail: printed ball | https://www.magnific.com/app/creation/mEnxgu7hJQ | none |
 | 07 | Detail: side label corner | https://www.magnific.com/app/creation/s7aZnSzl8e | none |
-| 08 | Back panel (top-down) | https://www.magnific.com/app/creation/SyEGBcjUb8 | ball text garbled; paste ball from https://www.magnific.com/app/creation/p86F7f5ehw (same geometry, ball correct) — awaiting review |
+| 08 | Back panel (top-down) | https://www.magnific.com/app/creation/SyEGBcjUb8 | fixed in export: ball pasted from https://www.magnific.com/app/creation/p86F7f5ehw (same geometry, ball correct) |
 | 09 | Open box, 4 sleeves | https://www.magnific.com/app/creation/aFcsiOzfSh | tiny sleeve lines: colon instead of semicolon — awaiting review |
 | 10 | Sleeve front | https://www.magnific.com/app/creation/SyEGBeyUb8 | awaiting review |
 | 11 | Sleeve back | https://www.magnific.com/app/creation/VX4EsseMMU | awaiting review |
 
-## Not done yet
+## Ecommerce exports (2026-12-04)
 
-- `ecommerce/` 2048×2048 JPG (q82) + WebP (q80) exports: blocked because the cloud container and Ian's Mac both refuse `pikaso.cdnpk.net` (Magnific downloads) and `ak-data.magnific.com` (uploads).
+`ecommerce/pgm-vs-golf-balls-12-NN-<shot>.jpg` and `.webp`, 11 shots, 2048×2048, sRGB profile embedded, downscaled from the 4K masters (Lanczos).
+
+- JPG progressive quality 82, WebP quality 80, all under 600 KB.
+- Exception: `06-detail-ball-print` has a fine brushed texture on the orange print that does not compress, so it uses JPG q72 (587 KB) and WebP q76 (564 KB) to stay under 600 KB.
+- 02 and 08 carry the paste fixes above; the fixed 4K masters are not committed (about 20 MB each as PNG).
+- Not exported yet: `instagram/`, `tiktok/`, `details/` sizes.
 
 ## Rejects (summary)
 
